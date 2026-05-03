@@ -1,0 +1,73 @@
+<svg width="1200" height="880" viewBox="0 0 1200 880" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="880" rx="60" fill="url(#bg)"/>
+  <circle cx="217" cy="183" r="132" fill="url(#orb1)"/>
+  <circle cx="961" cy="243" r="164" fill="url(#orb2)"/>
+  <circle cx="838" cy="704" r="148" fill="url(#orb3)"/>
+  <g filter="url(#blur)">
+    <rect x="118" y="126" width="964" height="628" rx="42" fill="url(#glass)" fill-opacity="0.92"/>
+    <rect x="118.75" y="126.75" width="962.5" height="626.5" rx="41.25" stroke="url(#stroke)" stroke-opacity="0.68" stroke-width="1.5"/>
+  </g>
+  <rect x="184" y="190" width="212" height="18" rx="9" fill="white" fill-opacity="0.62"/>
+  <rect x="184" y="226" width="126" height="12" rx="6" fill="white" fill-opacity="0.28"/>
+  <rect x="184" y="288" width="314" height="232" rx="34" fill="url(#panelOne)"/>
+  <rect x="538" y="288" width="330" height="232" rx="34" fill="url(#panelTwo)"/>
+  <rect x="900" y="288" width="118" height="232" rx="34" fill="white" fill-opacity="0.06"/>
+  <rect x="184" y="562" width="408" height="118" rx="28" fill="white" fill-opacity="0.06"/>
+  <rect x="622" y="562" width="396" height="118" rx="28" fill="url(#panelThree)"/>
+  <rect x="226" y="336" width="126" height="16" rx="8" fill="white" fill-opacity="0.56"/>
+  <rect x="226" y="366" width="74" height="12" rx="6" fill="white" fill-opacity="0.22"/>
+  <rect x="226" y="424" width="230" height="12" rx="6" fill="white" fill-opacity="0.2"/>
+  <rect x="226" y="450" width="182" height="12" rx="6" fill="white" fill-opacity="0.16"/>
+  <rect x="576" y="336" width="172" height="16" rx="8" fill="white" fill-opacity="0.6"/>
+  <rect x="576" y="366" width="92" height="12" rx="6" fill="white" fill-opacity="0.24"/>
+  <rect x="576" y="424" width="248" height="50" rx="25" fill="url(#action)"/>
+  <rect x="656" y="579" width="146" height="16" rx="8" fill="white" fill-opacity="0.56"/>
+  <rect x="656" y="609" width="84" height="12" rx="6" fill="white" fill-opacity="0.24"/>
+  <defs>
+    <filter id="blur" x="74" y="82" width="1052" height="716" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feFlood flood-opacity="0" result="BackgroundImageFix"/>
+      <feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+      <feGaussianBlur stdDeviation="22" result="effect1_foregroundBlur_0_1"/>
+    </filter>
+    <linearGradient id="bg" x1="139" y1="51" x2="1031" y2="862" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0D1730"/>
+      <stop offset="1" stop-color="#030813"/>
+    </linearGradient>
+    <radialGradient id="orb1" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(217 183) rotate(90) scale(132)">
+      <stop stop-color="#8DE7FF"/>
+      <stop offset="1" stop-color="#8DE7FF" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="orb2" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(961 243) rotate(90) scale(164)">
+      <stop stop-color="#FFD4A2"/>
+      <stop offset="1" stop-color="#FFD4A2" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="orb3" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(838 704) rotate(90) scale(148)">
+      <stop stop-color="#C9FFF3"/>
+      <stop offset="1" stop-color="#C9FFF3" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="glass" x1="118" y1="126" x2="915" y2="820" gradientUnits="userSpaceOnUse">
+      <stop stop-color="white" stop-opacity="0.22"/>
+      <stop offset="1" stop-color="white" stop-opacity="0.04"/>
+    </linearGradient>
+    <linearGradient id="stroke" x1="152" y1="152" x2="1030" y2="728" gradientUnits="userSpaceOnUse">
+      <stop stop-color="white"/>
+      <stop offset="1" stop-color="white" stop-opacity="0.08"/>
+    </linearGradient>
+    <linearGradient id="panelOne" x1="184" y1="288" x2="498" y2="520" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#8DE7FF" stop-opacity="0.2"/>
+      <stop offset="1" stop-color="white" stop-opacity="0.04"/>
+    </linearGradient>
+    <linearGradient id="panelTwo" x1="538" y1="288" x2="868" y2="520" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFDDB6" stop-opacity="0.16"/>
+      <stop offset="1" stop-color="white" stop-opacity="0.04"/>
+    </linearGradient>
+    <linearGradient id="panelThree" x1="622" y1="562" x2="1018" y2="680" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#C9FFF3" stop-opacity="0.18"/>
+      <stop offset="1" stop-color="white" stop-opacity="0.05"/>
+    </linearGradient>
+    <linearGradient id="action" x1="576" y1="424" x2="824" y2="474" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#8DE7FF" stop-opacity="0.9"/>
+      <stop offset="1" stop-color="#C9FFF3" stop-opacity="0.56"/>
+    </linearGradient>
+  </defs>
+</svg>
